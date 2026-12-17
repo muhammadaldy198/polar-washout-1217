@@ -9,4 +9,5 @@ buy symbols at least 4 percent below their 24-bar close, up
 to four 25 percent slots, exit at 24 bars, +7 or -8 percent.
 Hard brake at 9 percent drawdown, halt at 16, both far under
 the 25 percent guardrail. Trade-count insurance for quiet
-windows. Survival first, temporary rank second.
+windows. Survival first, temporary rank second. No averaging
+down, no pyramiding, deterministic.
